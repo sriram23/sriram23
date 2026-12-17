@@ -1,68 +1,59 @@
-# Sriram B
+# Hi, I'm Sriram 👋
 
-Frontend Engineer (6+ yrs) building high-performance, scalable interfaces with React and TypeScript.
+I'm a Frontend Engineer with 7+ years of software engineering experience, building products with React, TypeScript and Next.js.
 
-I focus on frontend architecture, rendering performance, real-time applications, and developer tools that make software more reliable.
+I enjoy working on frontend architecture, performance, developer tooling and building products from the ground up.
 
----
+## Featured Projects
 
-## Featured Work
+### [Sudeshi Code Review](https://github.com/sriram23/sudeshi-code-review)
 
-### Sudeshi Code Review
+A TypeScript CLI that scans JavaScript and TypeScript repositories for selected security patterns, with optional AI-assisted code review.
 
-An AI-assisted code review CLI for TypeScript and JavaScript repositories, combining deterministic code checks with optional AI-powered analysis.
+- Built a deterministic rule-based scanning engine.
+- Added optional Sarvam AI integration.
+- Supports Markdown and JSON reports.
+- Published as an npm package.
+- Includes automated tests and GitHub Actions workflows.
 
-- 🔍 Scans repositories for potential security issues using deterministic rules
-- 🛡️ Detects patterns such as dangerous HTML rendering, hardcoded credentials, and unsafe JavaScript URLs
-- 🤖 Integrates optional Sarvam AI review for additional analysis
-- 📝 Generates Markdown reports with severity levels and supporting evidence
-- 🧪 Built with TypeScript, automated tests, and a packaged CLI workflow
+[GitHub](https://github.com/sriram23/sudeshi-code-review) · [npm](https://www.npmjs.com/package/sudeshi-code-review)
 
-👉 [GitHub Repository](https://github.com/sriram23/sudeshi-code-review) · [npm Package](https://www.npmjs.com/package/sudeshi-code-review)
+### [Sudeshi AI Chat](https://github.com/sriram23/sudeshi-ai-chat)
 
-### Sudeshi AI Chat
+A multilingual AI chat application built with Next.js.
 
-A multilingual AI chat application built with Next.js, designed around real-time streaming, provider abstraction, conversation memory, and frontend performance.
+- Implemented real-time response streaming.
+- Built a provider abstraction for multiple AI backends.
+- Added token-aware conversation memory and summarization.
+- Optimized chat rendering with virtualization and memoization.
+- Implemented streaming metrics and usage tracking.
 
-- ⚡ Implemented real-time AI response streaming using SSE
-- 🔄 Built asynchronous workflows for reliable streaming interactions
-- 🚀 Optimized large chat histories using virtualization and memoization
-- 🧠 Implemented token-aware conversation memory and summarization
-- 📊 Added streaming metrics including time to first byte (TTFB) and tokens/sec
-- 🔌 Designed a provider abstraction for integrating different AI backends
+[GitHub](https://github.com/sriram23/sudeshi-ai-chat) · [Live Demo](https://sudeshi-ai-chat.vercel.app)
 
-👉 [GitHub Repository](https://github.com/sriram23/sudeshi-ai-chat) · [Live Demo](https://sudeshi-ai-chat.vercel.app)
+## Areas of Interest
 
----
+- Frontend architecture and scalable UI systems
+- React rendering and performance optimization
+- JavaScript and TypeScript
+- Real-time applications and streaming
+- Developer tools and AI-powered applications
 
-## Engineering Focus
+## Technologies
 
-- **React performance** — rendering behavior, virtualization, and memoization
-- **Frontend architecture** — scalable UI systems and state management
-- **Real-time applications** — SSE, streaming, and asynchronous workflows
-- **Developer tooling** — CLI design, static analysis, automated testing, and AI-assisted code review
-- **API-driven interfaces** — GraphQL, REST, and client-side data management
-- **Frontend modernization** — migrations, dependency upgrades, and performance improvements
+**Frontend:** React, Next.js, TypeScript, JavaScript, Zustand
 
----
+**Styling:** Tailwind CSS, Chakra UI, Mantine
 
-## Tech
+**Backend & APIs:** Node.js, GraphQL, REST, Apollo Client
 
-`React` `TypeScript` `Next.js` `JavaScript`  
-`Node.js` `GraphQL` `Zustand` `Apollo Client`  
-`Vite` `Tailwind CSS` `SSE` `Sarvam AI`  
-`Vitest` `GitHub Actions`
-
----
+**Tools:** Vite, Vitest, Docker, GitHub Actions
 
 ## Writing
 
-I write about frontend engineering, JavaScript fundamentals, performance, and lessons learned while building real-world applications and developer tools.
+I share notes and lessons from building software on my blog.
 
-👉 [Hashnode](https://sriram23.hashnode.dev/)
-
----
+[blog.imsriramb.com](https://blog.imsriramb.com)
 
 ## Connect
 
-👉 [LinkedIn](https://www.linkedin.com/in/imsriramb)
+[Portfolio](https://www.imsriramb.com) · [LinkedIn](https://www.linkedin.com/in/imsriramb) · [X](https://twitter.com/imsriramb)
